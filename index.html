@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>20K23 to 20K26 Promotion | ES Ruhango</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg-start: #0f172a;
+      --bg-end: #1e3a8a;
+      --card-bg: #ffffff;
+      --text-dark: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    header {
+      text-align: center;
+      color: #fff;
+    }
+
+    header .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: clamp(1.25rem, 4vw, 1.75rem);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    header h1 span {
+      display: block;
+      font-size: 0.6em;
+      font-weight: 400;
+      color: #cbd5e1;
+      margin-top: 6px;
+    }
+
+    .card {
+      width: 100%;
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+      padding: 32px 28px;
+    }
+
+    .card h2 {
+      color: var(--text-dark);
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .card p.subtitle {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .field input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: #f8fafc;
+    }
+
+    .field input::placeholder {
+      color: #94a3b8;
+    }
+
+    .field input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      background: #fff;
+    }
+
+    button {
+      margin-top: 8px;
+      padding: 13px 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      background: var(--primary);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    button:hover {
+      background: var(--primary-dark);
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    footer {
+      text-align: center;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <header>
+      <span class="badge">ES Ruhango</span>
+      <h1>
+        20K23 TO 20K26 PROMOTION
+        <span>JAH Bless</span>
+      </h1>
+    </header>
+
+    <div class="card">
+      <h2>Registration</h2>
+      <p class="subtitle">Sign in to continue with your registration.</p>
+
+      <form autocomplete="off">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+
+        <div class="field">
+          <label for="class">Class</label>
+          <input type="text" id="class" name="class" placeholder="Enter your class" required>
+        </div>
+
+        <div class="field">
+          <label for="passcode">Passcode</label>
+          <input type="password" id="passcode" name="passcode" placeholder="Enter your passcode" required>
+        </div>
+
+        <button type="submit">Sign in</button>
+      </form>
+        <a href="Mr.T.html">after that click here</a>
+    </div>
+
+    <footer>&copy; 2026 Mr.T &mdash; All rights reserved</footer>
+  </div>
+
+</body>
+</html>
